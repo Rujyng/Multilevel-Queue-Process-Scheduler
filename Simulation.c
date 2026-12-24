@@ -301,9 +301,6 @@ void executeProcess() {
             p->successive_interupt_count = 0;
         }
 
-        if (p->successive_interupt_count >= 3 && q == queueB) {
-            promote(p);
-        }
         // evict the process from the cpu, update to the next instruction in the process
         cpu->occupied = 0;
         p->current_instruction++;
